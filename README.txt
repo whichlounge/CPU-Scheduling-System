@@ -251,22 +251,11 @@ priority. Ties use earlier arrival time, then job ID.
 - Gantt storage is fixed at 20,000 segments. This is well above the supplied
   test cases but is a fixed implementation limit.
 
-10. GROUP MEMBERS AND CONTRIBUTIONS - FILL THIS BEFORE SUBMISSION
+10. CONTRIBUTIONS:
 ------------------------------------------------------------------
 
-Group member 1:
-  Name: Laiba Yousaf
-  Roll number: 23I-2135
-  Contribution: Logger process (fork, pipe, dup2), shared-memory report (fork, exec), priority scheduling bonus, Makefile, integration and final testing
-
-Group member 2:
-  Name: Minhal Hassan
-  Roll number: 24I-6109
-  Contribution: Dispatcher, job threads, semaphore synchronization, mutex protection, SRTF and Round Robin algorithms, Gantt chart and scheduling metrics
-
-Group member 3 (if applicable):
-  Name: Zuha Aman
-  Roll number: 24I-2103
-  Contribution: Logger process (fork, pipe, dup2), shared-memory report (fork, exec), priority scheduling bonus, Makefile, integration and final testing
+ Logger process (fork, pipe, dup2), shared-memory report (fork, exec), priority scheduling bonus, Makefile, integration and final testing
+ Dispatcher, job threads, semaphore synchronization, mutex protection, SRTF and Round Robin algorithms, Gantt chart and scheduling metrics
+ Logger process (fork, pipe, dup2), shared-memory report (fork, exec), priority scheduling bonus, Makefile, integration and final testing
 
 
