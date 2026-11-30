@@ -1,0 +1,7 @@
+# Required test: idle gaps and strongly different scheduling results.
+# ID  arrival  burst  priority
+J1 0 9 3
+J2 1 2 1
+J3 2 1 2
+J4 15 4 2
+J5 20 2 1

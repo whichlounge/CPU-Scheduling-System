@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/app/Documents/OS/Project/Project_23I-2135_24I-6109_24I-2103/src",
+      "program": "/Users/app/Documents/OS/Project/Project_23I-2135_24I-6109_24I-2103/src/build/Debug/outDebug"
+    }
+  ]
+}

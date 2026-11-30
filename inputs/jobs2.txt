@@ -1,0 +1,7 @@
+# Required test: all jobs arrive at time 0.
+# ID  arrival  burst  priority
+A 0 10 3
+B 0 1 1
+C 0 2 2
+D 0 6 4
+E 0 3 2
